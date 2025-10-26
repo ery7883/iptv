@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teleprompter - Moderator RTBL</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Control Panel -->
+        <div class="control-panel" id="controlPanel">
+            <div class="controls">
+                <button id="playPauseBtn" class="btn btn-primary">▶ Play</button>
+                <button id="resetBtn" class="btn btn-secondary">↺ Reset</button>
+                <button id="fullscreenBtn" class="btn btn-secondary">⛶ Fullscreen</button>
+                
+                <div class="speed-controls">
+                    <label for="speedSlider">Kecepatan:</label>
+                    <input type="range" id="speedSlider" min="0.5" max="3" value="1" step="0.1">
+                    <span id="speedValue">1x</span>
+                </div>
+                
+                <div class="font-controls">
+                    <label for="fontSlider">Font:</label>
+                    <input type="range" id="fontSlider" min="16" max="48" value="24" step="2">
+                    <span id="fontValue">24px</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Teleprompter Content -->
+        <div class="teleprompter" id="teleprompter">
+            <div class="content" id="content">
+                <div class="title">
+                    <h1>TEKS TELEPROMPTER MODERATOR</h1>
+                    <h2>ACARA: EKSPOSSE LAPORAN AKHIR RTBL<br>KORIDOR BANDARA SYAMSUDIN NOOR</h2>
+                </div>
+
+                <section class="section">
+                    <h3 class="section-title">1. PEMBUKAAN DAN SAPAAN AWAL</h3>
+                    <p class="instruction">(Tempo Lambat, Tegas)</p>
+                    
+                    <p class="speech">"Assalamualaikum Warahmatullahi Wabarakatuh."</p>
+                    <p class="speech">"Salam Sejahtera bagi kita semua."</p>
+                    <p class="pause">(Jeda)</p>
+                    
+                    <p class="speech">"Yang terhormat, Bapak Maulana, S.T., M.M., Sekretaris Dinas Pekerjaan Umum dan Penataan Ruang Kota Banjarbaru, yang kami hormati, dan yang akan membuka acara kita pagi ini."</p>
+                    <p class="pause">(Jeda)</p>
+                    
+                    <p class="speech">"Yang saya hormati, Bapak/Ibu perwakilan dari PT Angkasa Pura I (Persero) Bandara Internasional Syamsudin Noor dan Balai Pelaksanaan Jalan Nasional Kalimantan Selatan."</p>
+                    
+                    <p class="speech">"Yang saya hormati, Bapak/Ibu Kepala Dinas dan Kepala Badan di lingkungan Pemerintah Kota Banjarbaru."</p>
+                    
+                    <p class="speech">"Yang saya hormati, Bapak/Ibu perwakilan dari asosiasi pengembang APERSI, REI, dan HIMPERA, serta perwakilan retail modern dan pemilik lahan/bangunan di Koridor Bandara."</p>
+                    <p class="pause">(Jeda, Tersenyum)</p>
+                    
+                    <p class="speech">"Serta, yang kami banggakan, Tim Tenaga Ahli Penyusun RTBL dari PKPR UMB."</p>
+                    
+                    <p class="speech">"Selamat datang kami ucapkan kepada seluruh peserta Ekspose Laporan Akhir Rencana Tata Bangunan dan Lingkungan (RTBL) Koridor Kawasan Bandara Syamsudin Noor."</p>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">2. PENGANTAR DAN KONTEKS</h3>
+                    <p class="instruction">(Tempo Normal, Informatif)</p>
+                    
+                    <p class="speech">"Bapak/Ibu sekalian, perkenankan saya [Nama Anda, S.T., M.M.], Kepala Bidang Tata Ruang, untuk memandu jalannya ekspose pada pagi hari ini."</p>
+                    
+                    <p class="emphasis-instruction">(Tekankan Kalimat Berikut)</p>
+                    <p class="speech highlight">"Kawasan Koridor Bandara Syamsudin Noor adalah ETALASE dan GERBANG UTAMA Provinsi Kalimantan Selatan."</p>
+                    
+                    <p class="speech">"Perkembangan yang pesat —terutama sektor transportasi, pergudangan, dan jasa— menuntut kita memiliki instrumen pengendalian yang kuat dan terperinci."</p>
+                    
+                    <p class="emphasis-instruction">(Tekankan Visi)</p>
+                    <p class="speech highlight">"Dokumen RTBL ini bertujuan untuk mewujudkan kawasan ini sebagai Gerbang Provinsi yang TERPADU, BERDAYA SAING, dan BERWAWASAN LINGKUNGAN, atau yang kita singkat TERBANG."</p>
+                    
+                    <p class="speech">"Pada Laporan Antara, kita telah mengidentifikasi beberapa isu krusial:"</p>
+                    <ul class="bullet-points">
+                        <li>"Banyaknya bangunan melebihi KDB dan belum memenuhi KDH minimum."</li>
+                        <li>"Kebutuhan untuk menetapkan standar desain dengan Arsitektur Banjar dan penataan reklame."</li>
+                        <li>"Urgensi merencanakan utilitas bawah tanah (Underground Utility Line)."</li>
+                    </ul>
+                    
+                    <p class="speech">"Hari ini, kita akan melihat bagaimana Laporan Akhir ini mengintegrasikan semua masukan tersebut ke dalam ketentuan pengendalian yang mengikat."</p>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">3. PENYERAHAN WAKTU KEPADA PIMPINAN</h3>
+                    <p class="instruction">(Tempo Sopan, Formal)</p>
+                    
+                    <p class="speech">"Sebelum kita mendengarkan presentasi teknis, marilah kita dengarkan bersama Sambutan dan Arahan dari Pimpinan kami."</p>
+                    
+                    <p class="speech">"Dengan hormat, kami mengundang Bapak Maulana, S.T., M.M., Sekretaris Dinas Pekerjaan Umum dan Penataan Ruang Kota Banjarbaru, untuk memberikan sambutan sekaligus membuka acara."</p>
+                    
+                    <p class="speech">"Kepada Bapak Maulana, waktu dan tempat kami persilakan."</p>
+                    
+                    <p class="pause">(Tunggu Selesai)</p>
+                    
+                    <p class="speech">"Terima kasih atas sambutan dan arahan yang telah disampaikan oleh Bapak Sekretaris Dinas PUPR. Arahan ini akan menjadi pegangan bagi kita semua."</p>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">4. SESI PRESENTASI LAPORAN AKHIR</h3>
+                    <p class="instruction">(Tempo Jelas)</p>
+                    
+                    <p class="speech">"Bapak/Ibu hadirin, kini kita memasuki acara inti: Presentasi Laporan Akhir RTBL oleh Tim Tenaga Ahli."</p>
+                    
+                    <p class="emphasis-instruction">(Tekankan Poin Ini)</p>
+                    <p class="speech highlight">"Kami berharap seluruh stakeholder untuk menyimak secara saksama, karena hari ini, kita akan menetapkan secara rinci Ketentuan Pengendalian Rencana dan Pedoman Pengelolaan Kawasan yang akan berlaku dan mengikat."</p>
+                    
+                    <p class="speech">"Kami persilakan kepada Bapak/Ibu dari Tim Tenaga Ahli PKPR UMB. Waktu presentasi: 30 menit."</p>
+                    
+                    <p class="pause">(Tunggu Selesai)</p>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">5. SESI DISKUSI DAN TANYA JAWAB</h3>
+                    <p class="instruction">(Tempo Interaktif, Tegas Memandu)</p>
+                    
+                    <p class="speech">"Terima kasih kepada Tim Ahli. Kini, saatnya kita membuka sesi diskusi dan tanya jawab untuk mendapatkan masukan final dari Bapak/Ibu sekalian."</p>
+                    
+                    <p class="emphasis-instruction">(Ulangi Penegasan)</p>
+                    <p class="speech highlight">"Masukan Anda sangat penting, karena dokumen ini akan menjadi PERATURAN WALIKOTA."</p>
+                    
+                    <p class="speech">"Kami akan membuka dua termin diskusi, masing-masing tiga penanya/pemberi masukan."</p>
+                    
+                    <p class="subsection-title">(Termin I: Fokus Regulasi Teknis)</p>
+                    <p class="speech">"Untuk Termin Pertama, kami mengundang masukan dari:"</p>
+                    <ul class="bullet-points">
+                        <li>PT Angkasa Pura I terkait aspek KKOP dan HO p.</li>
+                        <li>Balai Pelaksanaan Jalan Nasional terkait sinkronisasi Right of Way dan utilitas.</li>
+                        <li>Perwakilan Pengembang (REI/APERSI) terkait implementasi ketentuan KDB/KDH.</li>
+                    </ul>
+                    
+                    <p class="speech">"Kepada Bapak/Ibu di Termin I, silakan sampaikan tanggapan/pertanyaan, durasi maksimal 3 menit per orang. Silakan."</p>
+                    
+                    <p class="pause">(Setelah Termin I selesai dijawab)</p>
+                    
+                    <p class="subsection-title">(Termin II: Fokus Sosial, Ekonomi, dan Pengelolaan)</p>
+                    <p class="speech">"Kita lanjutkan ke Termin Kedua. Fokus pada aspek sosial, ekonomi, dan pengelolaan:"</p>
+                    <ul class="bullet-points">
+                        <li>Perwakilan Dinas Lingkungan Hidup (DLH) terkait Rencana Banjir dan KDH.</li>
+                        <li>Perwakilan Retail Modern/Pemilik Lahan terkait Tata Kualitas Lingkungan, papan nama, dan Arsitektur Banjar.</li>
+                        <li>Perwakilan Masyarakat/Lurah terkait mengenai aspek sosial dan manfaat langsung RTBL.</li>
+                    </ul>
+                    
+                    <p class="speech">"Kepada Bapak/Ibu di Termin II, waktu dan tempat kami persilakan."</p>
+                    
+                    <p class="pause">(Setelah Termin II selesai dijawab)</p>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">6. PENUTUPAN DAN KESIMPULAN</h3>
+                    <p class="instruction">(Tempo Meyakinkan, Penutup)</p>
+                    
+                    <p class="speech">"Bapak/Ibu sekalian, kita telah sampai di penghujung acara."</p>
+                    
+                    <p class="speech">"Dari diskusi yang berbobot ini, kami simpulkan bahwa:"</p>
+                    <ul class="bullet-points">
+                        <li>"Laporan Akhir telah menjawab isu pengendalian intensitas lahan dan sejalan dengan KKOP."</li>
+                        <li>"Komitmen Identitas Arsitektur Banjar akan menjadi pembeda citra kawasan."</li>
+                        <li>"Kita semua sepakat bahwa dokumen ini harus segera ditetapkan sebagai Peraturan Walikota untuk diimplementasikan."</li>
+                    </ul>
+                    
+                    <p class="pause">(Jeda, Ucapkan Terima Kasih)</p>
+                    
+                    <p class="speech">"Kami ucapkan terima kasih atas partisipasi aktif dan masukan yang sangat berharga dari seluruh stakeholder."</p>
+                    
+                    <p class="speech">"Semua masukan ini akan menjadi bahan final bagi Tim Ahli sebelum penetapan resmi."</p>
+                    
+                    <p class="speech">"Dengan demikian, Ekspose Laporan Akhir RTBL Koridor Kawasan Bandara Syamsudin Noor secara resmi kami tutup."</p>
+                    
+                    <p class="emphasis-instruction">(Tegas, Kontak Mata)</p>
+                    <p class="speech highlight">"Wassalamualaikum Warahmatullahi Wabarakatuh."</p>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
